@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "root": "/home/you/Downloads",
+  "recursive": false,
+  "hash_duplicates": true,
+  "summary": {
+    "total_files": 5,
+    "by_category": {
+      "archives": 1,
+      "documents": 2,
+      "images": 1,
+      "spreadsheets": 1
+    },
+    "duplicates": 1,
+    "already_organized": 0
+  },
+  "actions": [
+    {
+      "source": "budget final.xlsx",
+      "destination": "spreadsheets/budget-final.xlsx",
+      "category": "spreadsheets",
+      "reason": "extension '.xlsx' maps to spreadsheets",
+      "already_organized": false
+    },
+    {
+      "source": "Holiday Photo.JPG",
+      "destination": "images/holiday-photo.jpg",
+      "category": "images",
+      "reason": "extension '.jpg' maps to images",
+      "already_organized": false
+    },
+    {
+      "source": "Invoice 2026.pdf",
+      "destination": "documents/invoice-2026.pdf",
+      "category": "documents",
+      "reason": "extension '.pdf' maps to documents",
+      "already_organized": false
+    },
+    {
+      "source": "invoice-2026.pdf",
+      "destination": "documents/invoice-2026-2.pdf",
+      "category": "documents",
+      "reason": "extension '.pdf' maps to documents",
+      "already_organized": false,
+      "duplicate_of": "Invoice 2026.pdf"
+    },
+    {
+      "source": "setup.zip",
+      "destination": "archives/setup.zip",
+      "category": "archives",
+      "reason": "extension '.zip' maps to archives",
+      "already_organized": false
+    }
+  ],
+  "note": "Plan only: no files were moved. Review, then apply with a manifest so every move can be undone."
+}
